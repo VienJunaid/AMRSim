@@ -33,7 +33,7 @@ enum class RobotEvent
     ArrivedAtDropoff
 };
 
-// Read-only data shared by every robot during the parallel phase.
+// Read only data shared by every robot during the parallel phase.
 struct WorldSnapshot
 {
     std::vector<Vec2> positions;   // positions[i] belongs to robot with id i

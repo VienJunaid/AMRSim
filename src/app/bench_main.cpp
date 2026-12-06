@@ -7,6 +7,8 @@
 #include <iostream>
 #include <thread>
 
+
+// This is an example right now
 int main(int argc, char** argv)
 {
     SimConfig cfg = parseArgs(argc, argv);

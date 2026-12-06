@@ -7,7 +7,7 @@
 
 class Map {
     public:
-        Map(float width, flaot height);
+        Map(float width, float height);
 
         float width() const {
             return width_;

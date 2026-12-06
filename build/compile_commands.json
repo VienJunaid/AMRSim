@@ -1,0 +1,68 @@
+[
+{
+  "directory": "/Users/nabilmouss/Desktop/Project files/C++/AMRSim/build",
+  "command": "/usr/bin/c++  -I\"/Users/nabilmouss/Desktop/Project files/C++/AMRSim/src\" -O3 -DNDEBUG -std=c++17 -arch arm64 -o CMakeFiles/amrsim_core.dir/src/core/Config.cpp.o -c \"/Users/nabilmouss/Desktop/Project files/C++/AMRSim/src/core/Config.cpp\"",
+  "file": "/Users/nabilmouss/Desktop/Project files/C++/AMRSim/src/core/Config.cpp",
+  "output": "CMakeFiles/amrsim_core.dir/src/core/Config.cpp.o"
+},
+{
+  "directory": "/Users/nabilmouss/Desktop/Project files/C++/AMRSim/build",
+  "command": "/usr/bin/c++  -I\"/Users/nabilmouss/Desktop/Project files/C++/AMRSim/src\" -O3 -DNDEBUG -std=c++17 -arch arm64 -o CMakeFiles/amrsim_core.dir/src/sim/Map.cpp.o -c \"/Users/nabilmouss/Desktop/Project files/C++/AMRSim/src/sim/Map.cpp\"",
+  "file": "/Users/nabilmouss/Desktop/Project files/C++/AMRSim/src/sim/Map.cpp",
+  "output": "CMakeFiles/amrsim_core.dir/src/sim/Map.cpp.o"
+},
+{
+  "directory": "/Users/nabilmouss/Desktop/Project files/C++/AMRSim/build",
+  "command": "/usr/bin/c++  -I\"/Users/nabilmouss/Desktop/Project files/C++/AMRSim/src\" -O3 -DNDEBUG -std=c++17 -arch arm64 -o CMakeFiles/amrsim_core.dir/src/sim/Mission.cpp.o -c \"/Users/nabilmouss/Desktop/Project files/C++/AMRSim/src/sim/Mission.cpp\"",
+  "file": "/Users/nabilmouss/Desktop/Project files/C++/AMRSim/src/sim/Mission.cpp",
+  "output": "CMakeFiles/amrsim_core.dir/src/sim/Mission.cpp.o"
+},
+{
+  "directory": "/Users/nabilmouss/Desktop/Project files/C++/AMRSim/build",
+  "command": "/usr/bin/c++  -I\"/Users/nabilmouss/Desktop/Project files/C++/AMRSim/src\" -O3 -DNDEBUG -std=c++17 -arch arm64 -o CMakeFiles/amrsim_core.dir/src/sim/MissionDispatcher.cpp.o -c \"/Users/nabilmouss/Desktop/Project files/C++/AMRSim/src/sim/MissionDispatcher.cpp\"",
+  "file": "/Users/nabilmouss/Desktop/Project files/C++/AMRSim/src/sim/MissionDispatcher.cpp",
+  "output": "CMakeFiles/amrsim_core.dir/src/sim/MissionDispatcher.cpp.o"
+},
+{
+  "directory": "/Users/nabilmouss/Desktop/Project files/C++/AMRSim/build",
+  "command": "/usr/bin/c++  -I\"/Users/nabilmouss/Desktop/Project files/C++/AMRSim/src\" -O3 -DNDEBUG -std=c++17 -arch arm64 -o CMakeFiles/amrsim_core.dir/src/sim/Robot.cpp.o -c \"/Users/nabilmouss/Desktop/Project files/C++/AMRSim/src/sim/Robot.cpp\"",
+  "file": "/Users/nabilmouss/Desktop/Project files/C++/AMRSim/src/sim/Robot.cpp",
+  "output": "CMakeFiles/amrsim_core.dir/src/sim/Robot.cpp.o"
+},
+{
+  "directory": "/Users/nabilmouss/Desktop/Project files/C++/AMRSim/build",
+  "command": "/usr/bin/c++  -I\"/Users/nabilmouss/Desktop/Project files/C++/AMRSim/src\" -O3 -DNDEBUG -std=c++17 -arch arm64 -o CMakeFiles/amrsim_core.dir/src/sim/CollisionResolver.cpp.o -c \"/Users/nabilmouss/Desktop/Project files/C++/AMRSim/src/sim/CollisionResolver.cpp\"",
+  "file": "/Users/nabilmouss/Desktop/Project files/C++/AMRSim/src/sim/CollisionResolver.cpp",
+  "output": "CMakeFiles/amrsim_core.dir/src/sim/CollisionResolver.cpp.o"
+},
+{
+  "directory": "/Users/nabilmouss/Desktop/Project files/C++/AMRSim/build",
+  "command": "/usr/bin/c++  -I\"/Users/nabilmouss/Desktop/Project files/C++/AMRSim/src\" -O3 -DNDEBUG -std=c++17 -arch arm64 -o CMakeFiles/amrsim_core.dir/src/sim/World.cpp.o -c \"/Users/nabilmouss/Desktop/Project files/C++/AMRSim/src/sim/World.cpp\"",
+  "file": "/Users/nabilmouss/Desktop/Project files/C++/AMRSim/src/sim/World.cpp",
+  "output": "CMakeFiles/amrsim_core.dir/src/sim/World.cpp.o"
+},
+{
+  "directory": "/Users/nabilmouss/Desktop/Project files/C++/AMRSim/build",
+  "command": "/usr/bin/c++  -I\"/Users/nabilmouss/Desktop/Project files/C++/AMRSim/src\" -O3 -DNDEBUG -std=c++17 -arch arm64 -o CMakeFiles/amrsim_core.dir/src/threading/ThreadPool.cpp.o -c \"/Users/nabilmouss/Desktop/Project files/C++/AMRSim/src/threading/ThreadPool.cpp\"",
+  "file": "/Users/nabilmouss/Desktop/Project files/C++/AMRSim/src/threading/ThreadPool.cpp",
+  "output": "CMakeFiles/amrsim_core.dir/src/threading/ThreadPool.cpp.o"
+},
+{
+  "directory": "/Users/nabilmouss/Desktop/Project files/C++/AMRSim/build",
+  "command": "/usr/bin/c++  -I\"/Users/nabilmouss/Desktop/Project files/C++/AMRSim/src\" -O3 -DNDEBUG -std=c++17 -arch arm64 -o CMakeFiles/amrsim_core.dir/src/bench/Benchmark.cpp.o -c \"/Users/nabilmouss/Desktop/Project files/C++/AMRSim/src/bench/Benchmark.cpp\"",
+  "file": "/Users/nabilmouss/Desktop/Project files/C++/AMRSim/src/bench/Benchmark.cpp",
+  "output": "CMakeFiles/amrsim_core.dir/src/bench/Benchmark.cpp.o"
+},
+{
+  "directory": "/Users/nabilmouss/Desktop/Project files/C++/AMRSim/build",
+  "command": "/usr/bin/c++  -I\"/Users/nabilmouss/Desktop/Project files/C++/AMRSim/src\" -isystem /opt/homebrew/opt/sfml@2/include -O3 -DNDEBUG -std=c++17 -arch arm64 -o CMakeFiles/amrsim.dir/src/main.cpp.o -c \"/Users/nabilmouss/Desktop/Project files/C++/AMRSim/src/main.cpp\"",
+  "file": "/Users/nabilmouss/Desktop/Project files/C++/AMRSim/src/main.cpp",
+  "output": "CMakeFiles/amrsim.dir/src/main.cpp.o"
+},
+{
+  "directory": "/Users/nabilmouss/Desktop/Project files/C++/AMRSim/build",
+  "command": "/usr/bin/c++  -I\"/Users/nabilmouss/Desktop/Project files/C++/AMRSim/src\" -isystem /opt/homebrew/opt/sfml@2/include -O3 -DNDEBUG -std=c++17 -arch arm64 -o CMakeFiles/amrsim.dir/src/render/window.cpp.o -c \"/Users/nabilmouss/Desktop/Project files/C++/AMRSim/src/render/window.cpp\"",
+  "file": "/Users/nabilmouss/Desktop/Project files/C++/AMRSim/src/render/window.cpp",
+  "output": "CMakeFiles/amrsim.dir/src/render/window.cpp.o"
+}
+]
