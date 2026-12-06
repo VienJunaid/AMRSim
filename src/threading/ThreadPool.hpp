@@ -1,3 +1,11 @@
+/*
+Author:  Vien Tran
+Class:   ECE 4122
+Last Date Modified: 12/06/2026
+Description:
+    Fixed-size worker thread pool (adapted from MiniPool in Lecture 6)
+*/
+
 // ThreadPool.hpp
 // Fixed-size pool of worker threads. Adapted from MiniPool in
 // CourseMaterial/notebooks/Lecture_06_Threads_Part3.ipynb.

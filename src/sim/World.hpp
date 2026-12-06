@@ -1,3 +1,11 @@
+/*
+Author:  Vien Tran
+Class:   ECE 4122
+Last Date Modified: 12/06/2026
+Description:
+    Declares the World class that owns the simulation and runs each tick
+*/
+
 // World.hpp
 // Owns the whole simulation and runs one tick per step().
 //

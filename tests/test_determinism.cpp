@@ -1,3 +1,11 @@
+/*
+Author:  Vien Tran
+Class:   ECE 4122
+Last Date Modified: 12/06/2026
+Description:
+    Checks that serial and multithreaded runs give identical results
+*/
+
 // test_determinism.cpp
 // Same seed, serial vs. 8 threads: every robot must end up in EXACTLY the
 // same place. If the parallel phase had a data race, this would fail

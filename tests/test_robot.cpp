@@ -1,3 +1,11 @@
+/*
+Author:  Vien Tran
+Class:   ECE 4122
+Last Date Modified: 12/06/2026
+Description:
+    Unit tests for the Robot state machine
+*/
+
 // test_robot.cpp
 // Drives one robot through a full mission and checks every state transition.
 #include "TestUtil.hpp"

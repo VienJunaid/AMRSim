@@ -1,3 +1,11 @@
+/*
+Author:  Vien Tran
+Class:   ECE 4122
+Last Date Modified: 12/06/2026
+Description:
+    Runs every test group for ctest
+*/
+
 // test_main.cpp
 // Runs every test group and returns non-zero if anything failed (so ctest sees it).
 #include "TestUtil.hpp"

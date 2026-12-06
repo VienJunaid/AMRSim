@@ -1,3 +1,11 @@
+/*
+Author:  Vien Tran
+Class:   ECE 4122
+Last Date Modified: 12/06/2026
+Description:
+    World implementation (tick pipeline)
+*/
+
 // World.cpp
 #include "sim/World.hpp"
 

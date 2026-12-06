@@ -1,3 +1,11 @@
+/*
+Author:  Vien Tran
+Class:   ECE 4122
+Last Date Modified: 12/06/2026
+Description:
+    Mission struct for one pickup-and-delivery job
+*/
+
 // Mission.hpp
 // One pickup-and-delivery job handed out by the MissionDispatcher.
 #pragma once

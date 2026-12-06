@@ -1,3 +1,11 @@
+/*
+Author:  Vien Tran
+Class:   ECE 4122
+Last Date Modified: 12/06/2026
+Description:
+    SimConfig struct that holds every tunable simulation parameter
+*/
+
 // Config.hpp
 // All tunable simulation parameters live in one struct so every class
 // (World, Robot, Benchmark, Renderer) reads the same values.

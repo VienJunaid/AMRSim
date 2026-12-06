@@ -1,3 +1,11 @@
+/*
+Author:  Vien Tran
+Class:   ECE 4122
+Last Date Modified: 12/06/2026
+Description:
+    Declares the Robot class (state machine, mission, and motion)
+*/
+
 // Robot.hpp
 // One AMR: its state machine, current mission, and motion.
 //

@@ -1,3 +1,11 @@
+/*
+Author:  Vien Tran
+Class:   ECE 4122
+Last Date Modified: 12/06/2026
+Description:
+    Parses the config file and command-line flags into a SimConfig
+*/
+
 // Config.cpp
 // Parses config/default.cfg and command-line flags into a SimConfig
 #include "core/Config.hpp"

@@ -1,3 +1,11 @@
+/*
+Author:  Vien Tran
+Class:   ECE 4122
+Last Date Modified: 12/06/2026
+Description:
+    Unit tests for the MissionDispatcher
+*/
+
 // test_dispatcher.cpp
 #include "TestUtil.hpp"
 

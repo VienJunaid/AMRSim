@@ -1,3 +1,11 @@
+/*
+Author:  Vien Tran
+Class:   ECE 4122
+Last Date Modified: 12/06/2026
+Description:
+    Runs the serial vs. thread pool timing sweep and writes the results CSV
+*/
+
 // Benchmark.cpp
 #include "bench/Benchmark.hpp"
 

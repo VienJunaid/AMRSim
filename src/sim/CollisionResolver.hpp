@@ -1,3 +1,11 @@
+/*
+Author:  Vien Tran
+Class:   ECE 4122
+Last Date Modified: 12/06/2026
+Description:
+    Declares the serial collision pass that pushes overlapping robots apart
+*/
+
 // CollisionResolver.hpp
 // The single serial synchronization pass that runs after all intents are
 // computed. Overlapping robots are pushed apart (split by priority) for up
