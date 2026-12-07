@@ -214,6 +214,30 @@ src/main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/amrsim.dir/build.make CMakeFiles/amrsim.dir/src/main.cpp.s
 .PHONY : src/main.cpp.s
 
+src/render/step.o: src/render/step.cpp.o
+.PHONY : src/render/step.o
+
+# target to build an object file
+src/render/step.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/amrsim.dir/build.make CMakeFiles/amrsim.dir/src/render/step.cpp.o
+.PHONY : src/render/step.cpp.o
+
+src/render/step.i: src/render/step.cpp.i
+.PHONY : src/render/step.i
+
+# target to preprocess a source file
+src/render/step.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/amrsim.dir/build.make CMakeFiles/amrsim.dir/src/render/step.cpp.i
+.PHONY : src/render/step.cpp.i
+
+src/render/step.s: src/render/step.cpp.s
+.PHONY : src/render/step.s
+
+# target to generate assembly for a file
+src/render/step.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/amrsim.dir/build.make CMakeFiles/amrsim.dir/src/render/step.cpp.s
+.PHONY : src/render/step.cpp.s
+
 src/render/window.o: src/render/window.cpp.o
 .PHONY : src/render/window.o
 
@@ -425,6 +449,9 @@ help:
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"
+	@echo "... src/render/step.o"
+	@echo "... src/render/step.i"
+	@echo "... src/render/step.s"
 	@echo "... src/render/window.o"
 	@echo "... src/render/window.i"
 	@echo "... src/render/window.s"

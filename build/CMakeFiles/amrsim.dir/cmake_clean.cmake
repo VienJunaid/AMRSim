@@ -1,6 +1,8 @@
 file(REMOVE_RECURSE
   "CMakeFiles/amrsim.dir/src/main.cpp.o"
   "CMakeFiles/amrsim.dir/src/main.cpp.o.d"
+  "CMakeFiles/amrsim.dir/src/render/step.cpp.o"
+  "CMakeFiles/amrsim.dir/src/render/step.cpp.o.d"
   "CMakeFiles/amrsim.dir/src/render/window.cpp.o"
   "CMakeFiles/amrsim.dir/src/render/window.cpp.o.d"
   "amrsim"

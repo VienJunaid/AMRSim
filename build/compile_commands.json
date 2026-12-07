@@ -64,5 +64,11 @@
   "command": "/usr/bin/c++  -I\"/Users/nabilmouss/Desktop/Project files/C++/AMRSim/src\" -isystem /opt/homebrew/opt/sfml@2/include -O3 -DNDEBUG -std=c++17 -arch arm64 -o CMakeFiles/amrsim.dir/src/render/window.cpp.o -c \"/Users/nabilmouss/Desktop/Project files/C++/AMRSim/src/render/window.cpp\"",
   "file": "/Users/nabilmouss/Desktop/Project files/C++/AMRSim/src/render/window.cpp",
   "output": "CMakeFiles/amrsim.dir/src/render/window.cpp.o"
+},
+{
+  "directory": "/Users/nabilmouss/Desktop/Project files/C++/AMRSim/build",
+  "command": "/usr/bin/c++  -I\"/Users/nabilmouss/Desktop/Project files/C++/AMRSim/src\" -isystem /opt/homebrew/opt/sfml@2/include -O3 -DNDEBUG -std=c++17 -arch arm64 -o CMakeFiles/amrsim.dir/src/render/step.cpp.o -c \"/Users/nabilmouss/Desktop/Project files/C++/AMRSim/src/render/step.cpp\"",
+  "file": "/Users/nabilmouss/Desktop/Project files/C++/AMRSim/src/render/step.cpp",
+  "output": "CMakeFiles/amrsim.dir/src/render/step.cpp.o"
 }
 ]

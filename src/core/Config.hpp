@@ -10,7 +10,7 @@ struct SimConfig
 {
     // Fleet / threading
     int numRobots = 50;
-    int numThreads = 0;          // 0 = use hardware_concurrency, 1 = serial baseline
+    int numThreads = 1;          // 0 = use hardware_concurrency, 1 = serial baseline
     unsigned seed = 42;          // same seed -> same missions -> repeatable runs
 
     // Map (world units, 1 unit = 1 pixel at default zoom)

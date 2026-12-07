@@ -9,6 +9,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/Users/nabilmouss/Desktop/Project files/C++/AMRSim/src/main.cpp" "CMakeFiles/amrsim.dir/src/main.cpp.o" "gcc" "CMakeFiles/amrsim.dir/src/main.cpp.o.d"
+  "/Users/nabilmouss/Desktop/Project files/C++/AMRSim/src/render/step.cpp" "CMakeFiles/amrsim.dir/src/render/step.cpp.o" "gcc" "CMakeFiles/amrsim.dir/src/render/step.cpp.o.d"
   "/Users/nabilmouss/Desktop/Project files/C++/AMRSim/src/render/window.cpp" "CMakeFiles/amrsim.dir/src/render/window.cpp.o" "gcc" "CMakeFiles/amrsim.dir/src/render/window.cpp.o.d"
   )
 

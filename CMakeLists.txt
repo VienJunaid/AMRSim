@@ -45,7 +45,7 @@ if(AMRSIM_BUILD_GUI)
     add_executable(amrsim
         src/main.cpp
         src/render/window.cpp
-
+        src/render/step.cpp;
         # add moire executables here...
     )
 

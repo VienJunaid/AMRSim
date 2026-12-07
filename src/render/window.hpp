@@ -2,7 +2,7 @@
 // Date: 12/6/26
 // GT username: nmouss3
 
+#include <sim/World.hpp>
+#include <SFML/Graphics.hpp>
 
-#include <SFML/Window.hpp>
-
-sf::Window create_window(float width, float height);
+sf::RenderWindow create_window(float width, float height, World& world);

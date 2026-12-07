@@ -1,6 +1,6 @@
 CMakeFiles/amrsim.dir/src/render/window.cpp.o: \
   /Users/nabilmouss/Desktop/Project\ files/C++/AMRSim/src/render/window.cpp \
-  /Users/nabilmouss/Desktop/Project\ files/C++/AMRSim/src/render/window.hpp \
+  /opt/homebrew/opt/sfml@2/include/SFML/Graphics.hpp \
   /opt/homebrew/opt/sfml@2/include/SFML/Window.hpp \
   /opt/homebrew/opt/sfml@2/include/SFML/System.hpp \
   /opt/homebrew/opt/sfml@2/include/SFML/Config.hpp \
@@ -834,4 +834,112 @@ CMakeFiles/amrsim.dir/src/render/window.cpp.o: \
   /opt/homebrew/opt/sfml@2/include/SFML/Window/WindowBase.hpp \
   /opt/homebrew/opt/sfml@2/include/SFML/Window/Vulkan.hpp \
   /opt/homebrew/opt/sfml@2/include/SFML/Window/WindowHandle.hpp \
-  /opt/homebrew/opt/sfml@2/include/SFML/Window/WindowStyle.hpp
+  /opt/homebrew/opt/sfml@2/include/SFML/Window/WindowStyle.hpp \
+  /opt/homebrew/opt/sfml@2/include/SFML/Graphics/BlendMode.hpp \
+  /opt/homebrew/opt/sfml@2/include/SFML/Graphics/Export.hpp \
+  /opt/homebrew/opt/sfml@2/include/SFML/Graphics/CircleShape.hpp \
+  /opt/homebrew/opt/sfml@2/include/SFML/Graphics/Shape.hpp \
+  /opt/homebrew/opt/sfml@2/include/SFML/Graphics/Drawable.hpp \
+  /opt/homebrew/opt/sfml@2/include/SFML/Graphics/RenderStates.hpp \
+  /opt/homebrew/opt/sfml@2/include/SFML/Graphics/Transform.hpp \
+  /opt/homebrew/opt/sfml@2/include/SFML/Graphics/Rect.hpp \
+  /opt/homebrew/opt/sfml@2/include/SFML/Graphics/Rect.inl \
+  /opt/homebrew/opt/sfml@2/include/SFML/Graphics/Transformable.hpp \
+  /opt/homebrew/opt/sfml@2/include/SFML/Graphics/VertexArray.hpp \
+  /opt/homebrew/opt/sfml@2/include/SFML/Graphics/Vertex.hpp \
+  /opt/homebrew/opt/sfml@2/include/SFML/Graphics/Color.hpp \
+  /opt/homebrew/opt/sfml@2/include/SFML/Graphics/PrimitiveType.hpp \
+  /opt/homebrew/opt/sfml@2/include/SFML/Graphics/ConvexShape.hpp \
+  /opt/homebrew/opt/sfml@2/include/SFML/Graphics/Font.hpp \
+  /opt/homebrew/opt/sfml@2/include/SFML/Graphics/Glyph.hpp \
+  /opt/homebrew/opt/sfml@2/include/SFML/Graphics/Texture.hpp \
+  /opt/homebrew/opt/sfml@2/include/SFML/Graphics/Image.hpp \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/map \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__tree \
+  /opt/homebrew/opt/sfml@2/include/SFML/Graphics/RectangleShape.hpp \
+  /opt/homebrew/opt/sfml@2/include/SFML/Graphics/RenderTarget.hpp \
+  /opt/homebrew/opt/sfml@2/include/SFML/Graphics/View.hpp \
+  /opt/homebrew/opt/sfml@2/include/SFML/Graphics/RenderTexture.hpp \
+  /opt/homebrew/opt/sfml@2/include/SFML/Graphics/RenderWindow.hpp \
+  /opt/homebrew/opt/sfml@2/include/SFML/Graphics/Shader.hpp \
+  /opt/homebrew/opt/sfml@2/include/SFML/Graphics/Glsl.hpp \
+  /opt/homebrew/opt/sfml@2/include/SFML/Graphics/Glsl.inl \
+  /opt/homebrew/opt/sfml@2/include/SFML/Graphics/Sprite.hpp \
+  /opt/homebrew/opt/sfml@2/include/SFML/Graphics/Text.hpp \
+  /opt/homebrew/opt/sfml@2/include/SFML/Graphics/VertexBuffer.hpp \
+  /Users/nabilmouss/Desktop/Project\ files/C++/AMRSim/src/render/window.hpp \
+  /Users/nabilmouss/Desktop/Project\ files/C++/AMRSim/src/sim/World.hpp \
+  /Users/nabilmouss/Desktop/Project\ files/C++/AMRSim/src/core/Config.hpp \
+  /Users/nabilmouss/Desktop/Project\ files/C++/AMRSim/src/sim/CollisionResolver.hpp \
+  /Users/nabilmouss/Desktop/Project\ files/C++/AMRSim/src/sim/Robot.hpp \
+  /Users/nabilmouss/Desktop/Project\ files/C++/AMRSim/src/core/Vec2.hpp \
+  /Users/nabilmouss/Desktop/Project\ files/C++/AMRSim/src/sim/Mission.hpp \
+  /Users/nabilmouss/Desktop/Project\ files/C++/AMRSim/src/sim/Map.hpp \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/random \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/bernoulli_distribution.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/uniform_real_distribution.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/generate_canonical.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/binomial_distribution.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/cauchy_distribution.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/chi_squared_distribution.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/gamma_distribution.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/exponential_distribution.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/default_random_engine.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/linear_congruential_engine.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/is_seed_sequence.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discard_block_engine.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/numeric \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__numeric/accumulate.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__numeric/adjacent_difference.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__numeric/inner_product.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__numeric/iota.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__numeric/exclusive_scan.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__numeric/gcd_lcm.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__numeric/inclusive_scan.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__numeric/pstl.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__numeric/reduce.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__numeric/transform_exclusive_scan.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__numeric/transform_inclusive_scan.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__numeric/transform_reduce.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/execution \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_execution_policy.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/extreme_value_distribution.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/fisher_f_distribution.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/geometric_distribution.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/negative_binomial_distribution.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/poisson_distribution.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/clamp_to_integral.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/normal_distribution.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/independent_bits_engine.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/knuth_b.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/shuffle_order_engine.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/lognormal_distribution.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/mersenne_twister_engine.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/piecewise_constant_distribution.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/piecewise_linear_distribution.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/random_device.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/ranlux.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/subtract_with_carry_engine.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/seed_seq.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/student_t_distribution.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/uniform_random_bit_generator.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/weibull_distribution.h \
+  /Users/nabilmouss/Desktop/Project\ files/C++/AMRSim/src/sim/MissionDispatcher.hpp \
+  /Users/nabilmouss/Desktop/Project\ files/C++/AMRSim/src/threading/ThreadPool.hpp \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/condition_variable \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__stop_token/stop_callback.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__stop_token/intrusive_shared_ptr.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__stop_token/stop_state.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__stop_token/atomic_unique_lock.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__stop_token/intrusive_list_view.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__stop_token/stop_token.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/future \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__thread/thread.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/sstream \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/istream \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/chrono \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__chrono/file_clock.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/forward_list \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/thread \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__thread/this_thread.h
