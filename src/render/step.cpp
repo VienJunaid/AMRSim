@@ -14,6 +14,10 @@ void drawWindow(World& world, sf::RenderWindow &window, sf::Font& font){
     sf::Text workingLabel("WORKING", font, 12);
     workingLabel.setFillColor(sf::Color::White);
 
+    // create robot that is pending 
+    sf::RectangleShape pendingPickup(sf::Vector2f(10.f, 10.f));
+    sf::CircleShape pendingDropoff(6.f, 3);
+
     for (const Robot& r : robots){
 
         sf::CircleShape robotShape; // the object to update
