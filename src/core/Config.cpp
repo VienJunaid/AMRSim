@@ -107,6 +107,7 @@ SimConfig parseArgs(int argc, char** argv)
     for (int i = 1; i < argc; ++i)
     {
         std::string arg = argv[i];
+        if (arg == "--test")     { continue; } // Handled in main().
         if (arg == "--headless") { cfg.headless = true; continue; }
         if (arg == "--config")   { ++i; continue; }
         if (arg.rfind("--", 0) != 0 || i + 1 >= argc)
