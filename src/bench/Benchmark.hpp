@@ -1,3 +1,11 @@
+/*
+Author:  Vien Tran
+Class:   ECE 4122
+Last Date Modified: 12/06/2026
+Description:
+    Declares the benchmark that times World::step() for each robot/thread count
+*/
+
 // Benchmark.hpp
 // Times World::step() for every (robot count, thread count) pair and writes
 // a CSV for the report: single-threaded baseline vs. thread pool.

@@ -1,3 +1,11 @@
+/*
+Author:  Vien Tran
+Class:   ECE 4122
+Last Date Modified: 12/06/2026
+Description:
+    2D float vector type shared by the whole simulation
+*/
+
 // Vec 2.hpp
 // Tiny 2D float vector used by the whole simulation
 // We used our own type (instead of sf::Vector2f) so the later never depends

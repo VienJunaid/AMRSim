@@ -1,3 +1,11 @@
+/*
+Author:  Vien Tran
+Class:   ECE 4122
+Last Date Modified: 12/06/2026
+Description:
+    Entry point for the headless benchmark (amrsim_bench)
+*/
+
 // bench_main.cpp
 // Headless benchmark: no window, no SFML. Safe to run on a PACE-ICE compute node.
 //   ./amrsim_bench --robots-list 10,50,100,250 --threads-list 1,2,4,8 --ticks 2000

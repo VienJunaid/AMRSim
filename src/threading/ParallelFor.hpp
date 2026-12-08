@@ -1,3 +1,11 @@
+/*
+Author:  Vien Tran
+Class:   ECE 4122
+Last Date Modified: 12/06/2026
+Description:
+    Splits [0, n) into one chunk per thread, runs them on the pool, and waits
+*/
+
 // ParallelFor.hpp
 // Splits the index range [0, n) into one contiguous chunk per pool thread,
 // runs body(begin, end) on each chunk, and WAITS for all of them
