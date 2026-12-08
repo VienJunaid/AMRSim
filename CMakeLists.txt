@@ -22,7 +22,6 @@ add_library(amrsim_core
     src/sim/CollisionResolver.cpp
     src/sim/World.cpp
     src/threading/ThreadPool.cpp
-    src/bench/Benchmark.cpp
 )
 
 target_include_directories(amrsim_core PUBLIC

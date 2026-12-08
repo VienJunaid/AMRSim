@@ -1,0 +1,74 @@
+# =============================================================================
+# ECE 4122/6122 — Advanced Programming Techniques for Engineering Applications
+# Fall 2026 · Georgia Institute of Technology
+#
+# Conda environment for running the lecture notebooks and building the C++
+# examples. The notebooks use a *Python* Jupyter kernel only as a driver:
+# code cells write C++ source with %%writefile and compile/run it with %%bash,
+# so this environment provides Jupyter plus the C++ toolchain and libraries
+# the in-notebook builds expect (g++ with OpenMP, SFML, GLFW/GLM, Assimp,
+# Open MPI).
+#
+# Create:    conda env create -f environment.yml
+# Activate:  conda activate ece4122-6122
+# Register:  python -m ipykernel install --user --name ece4122-6122 \
+#                --display-name "Python (ECE 4122/6122)"
+# Launch:    jupyter lab
+#
+# Notes
+#  * CUDA (nvcc) is NOT installed here. On PACE-ICE run `module load cuda`
+#    before compiling the CUDA notebooks; for a local NVIDIA machine you may
+#    uncomment the cuda-toolkit line below (requires an NVIDIA driver).
+#  * OpenGL: conda supplies GLFW and GLM; the runtime libGL comes from your
+#    system's graphics drivers (already present on PACE-ICE and most desktops).
+#    glad is vendored alongside the OpenGL notebooks (glad.c + include/).
+#  * Assimp (Open Asset Import Library) supports the OpenGL supplement
+#    notebook and Starter Project 20 (model_viewer). The package installs the
+#    headers, libassimp, a CMake config (assimp::assimp), and the `assimp`
+#    command-line tool (`assimp info model.obj`).
+#  * Compiler: conda-forge libraries (Assimp, SFML) are built with a recent
+#    GCC. Linking them with the SYSTEM g++ fails with errors such as
+#      undefined reference to `__cxa_call_terminate@CXXABI_1.3.15'
+#    so ALWAYS build inside this environment: `c-compiler`/`cxx-compiler`
+#    install x86_64-conda-linux-gnu-gcc/g++ and export CC/CXX on activation.
+#    Do not `module load gcc` in the same shell. Verify after creating:
+#      conda activate ece4122-6122
+#      x86_64-conda-linux-gnu-g++ --version     # a GCC version, not an error
+#    If it prints "cannot execute 'cc1'", the toolchain is partially
+#    installed; repair with
+#      conda install -c conda-forge --force-reinstall c-compiler cxx-compiler
+#  * The graphics notebooks (SFML, OpenGL) open windows, so run them on a
+#    machine with a display or through PACE-ICE Open OnDemand's desktop.
+#
+# © 2026 Jeff Hurley · Georgia Institute of Technology. All rights reserved.
+# =============================================================================
+name: ece4122-6122
+channels:
+  - conda-forge
+dependencies:
+  # --- Python + Jupyter (the notebook driver) --------------------------------
+  - python=3.11
+  - jupyterlab>=4
+  - notebook
+  - ipykernel
+  - ipython
+
+  # --- C/C++ toolchain (use THESE, not the system compiler; see notes) -------
+  - c-compiler            # gcc  (also needed for glad.c in the OpenGL projects)
+  - cxx-compiler          # g++  (C++17, OpenMP via -fopenmp; pulls gxx_impl_linux-64)
+  - make
+  - cmake
+  - pkg-config
+  - patchelf              # rewrites RPATH after linking (PACE-ICE Spack gcc module injects its own)
+  #- gdb                   # debugger used in the toolchain discussions
+
+  # --- Libraries used by the in-notebook builds ------------------------------
+  - sfml                  # Weeks 1–2: 2D graphics (-lsfml-graphics/-window/-system)
+  - glfw                  # Weeks 6–7: OpenGL windowing (-lglfw)
+  - glm                   # Weeks 6–7: OpenGL math (header-only)
+  - assimp                # OpenGL supplement / Starter Project 20: model import (-lassimp)
+  - libstdcxx-ng          # runtime libstdc++ matching the conda-built libraries above
+  - openmpi               # Week 12: mpic++ / mpirun for the MPI notebooks
+
+  # --- Optional: local NVIDIA GPU only (PACE-ICE uses `module load cuda`) ----
+  # - nvidia::cuda-toolkit

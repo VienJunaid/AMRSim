@@ -1,2 +1,0 @@
-/usr/bin/ar qc libamrsim_core.a CMakeFiles/amrsim_core.dir/src/core/Config.cpp.o CMakeFiles/amrsim_core.dir/src/sim/Map.cpp.o CMakeFiles/amrsim_core.dir/src/sim/Mission.cpp.o CMakeFiles/amrsim_core.dir/src/sim/MissionDispatcher.cpp.o CMakeFiles/amrsim_core.dir/src/sim/Robot.cpp.o CMakeFiles/amrsim_core.dir/src/sim/CollisionResolver.cpp.o CMakeFiles/amrsim_core.dir/src/sim/World.cpp.o CMakeFiles/amrsim_core.dir/src/threading/ThreadPool.cpp.o CMakeFiles/amrsim_core.dir/src/bench/Benchmark.cpp.o
-/usr/bin/ranlib libamrsim_core.a

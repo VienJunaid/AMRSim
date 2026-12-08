@@ -1,4 +1,0 @@
-/Users/nabilmouss/Desktop/Project files/C++/AMRSim/build/CMakeFiles/amrsim_core.dir
-/Users/nabilmouss/Desktop/Project files/C++/AMRSim/build/CMakeFiles/amrsim.dir
-/Users/nabilmouss/Desktop/Project files/C++/AMRSim/build/CMakeFiles/edit_cache.dir
-/Users/nabilmouss/Desktop/Project files/C++/AMRSim/build/CMakeFiles/rebuild_cache.dir
